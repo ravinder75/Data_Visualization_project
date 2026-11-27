@@ -40,30 +40,30 @@ This project transforms raw retail transaction data into **executive-grade dashb
 ## 📂 Project Structure
 
 ```
-CodeAlpha_DataVisualization/
+Data_Visualization/
 │
-├── 📱 app.py                                    ← Streamlit interactive web app
-├── 📋 requirements.txt                          ← All Python dependencies
+├── 📱 app.py                        ← Streamlit interactive web app
+├── 📋 requirements.txt              ← All Python dependencies
 ├── 🚫 .gitignore
 ├── 📖 README.md
 │
 ├── 📁 data/
 │   ├── raw/
-│   │   └── superstore_sales.csv                 ← Original dataset (auto-downloaded)
+│   │   └── superstore_sales.csv     ← Original dataset (auto-downloaded)
 │   └── processed/
-│       └── superstore_tableau_ready.csv          ← Cleaned & feature-engineered CSV
+│       └── superstore_tableau_ready.csv  ← Cleaned & feature-engineered CSV
 │
 ├── 📁 src/
-│   ├── download_data.py                         ← Downloads & verifies dataset
-│   └── build_visualizations.py                  ← Full visualization pipeline
+│   ├── download_data.py             ← Downloads & verifies dataset
+│   └── build_visualizations.py     ← Full visualization pipeline
 │
 ├── 📁 notebooks/
 │   └── 01_Superstore_Visualization_Story.ipynb  ← Executed notebook with outputs
 │
 └── 📁 outputs/
-    ├── kpi_summary.json                         ← Headline KPI metrics
-    ├── Data_Storytelling_Report.md              ← Written narrative & recommendations
-    ├── interactive_dashboard.html               ← Standalone Plotly dashboard (open in browser)
+    ├── kpi_summary.json             ← Headline KPI metrics
+    ├── Data_Storytelling_Report.md  ← Written narrative & recommendations
+    ├── interactive_dashboard.html   ← Standalone Plotly dashboard (open in browser)
     └── charts/
         ├── 01_executive_kpi_dashboard.png
         ├── 02_monthly_sales_profit_trend.png
@@ -89,6 +89,7 @@ CodeAlpha_DataVisualization/
 | 06 | **Shipping Pareto** | Lead-time boxplots + top-20 state revenue Pareto (80/20) curve |
 
 ### Interactive Dashboard (`outputs/interactive_dashboard.html`)
+
 - Standalone HTML — opens in any browser, **no server needed**
 - 4-panel layout: Monthly trend · Sub-category profit · Discount impact · Region margins
 - Hover tooltips, zoom, pan, and filter built-in
@@ -99,10 +100,10 @@ CodeAlpha_DataVisualization/
 
 | Finding | Numbers |
 |:--------|:--------|
-| **Overall net profit margin** | **11.6%** on \$2.3M in total revenue |
+| **Overall net profit margin** | **11.6%** on $2.3M in total revenue |
 | **Loss-making order lines** | **~26%** of all 9,994 line items are net losses |
-| **Worst sub-categories** | Tables (−\$17.7K), Bookcases (−\$3.5K), Supplies (−\$1.2K) |
-| **Best sub-categories** | Copiers (+\$55.6K), Phones (+\$44.5K), Accessories (+\$41.9K) |
+| **Worst sub-categories** | Tables (−$17.7K), Bookcases (−$3.5K), Supplies (−$1.2K) |
+| **Best sub-categories** | Copiers (+$55.6K), Phones (+$44.5K), Accessories (+$41.9K) |
 | **The discount cliff** | Avg profit goes **negative above 20% discount**; >40% discount → 97% loss rate |
 | **Strongest region** | West: **14.0% margin** |
 | **Weakest region** | Central: **7.8% margin** (dragged down by Texas & Illinois) |
@@ -113,45 +114,51 @@ CodeAlpha_DataVisualization/
 
 ## 🎯 Business Recommendations
 
-1. **Cap discounts at 20%** — require manager approval above this threshold, especially for Furniture
-2. **Reprice or bundle Tables & Bookcases** — these lose money even at full price due to freight costs
-3. **Fix Central Region profitability** — audit Texas & Illinois promo policies
-4. **Pre-stage Q4 inventory** — lock in carrier capacity before September peak demand
+1. 🚫 **Cap discounts at 20%** — require manager approval above this threshold, especially for Furniture
+2. 📦 **Reprice or bundle Tables & Bookcases** — these lose money even at full price due to freight costs
+3. 🔍 **Fix Central Region profitability** — audit Texas & Illinois promo policies
+4. 📅 **Pre-stage Q4 inventory** — lock in carrier capacity before September peak demand
 
 ---
 
 ## 🚀 How to Run
 
-### Option A — Streamlit Web App (Recommended)
-```bash
-# From the parent siddu\ directory:
-.\.venv\Scripts\streamlit.exe run Data_Visualization\app.py --server.port 8502
+### Option A — Streamlit Web App *(Recommended)*
 
-# OR from inside this folder:
+```bash
+# From inside the Data_Visualization folder:
 streamlit run app.py
+
+# OR from the parent siddu\ directory:
+.\.venv\Scripts\streamlit.exe run Data_Visualization\app.py --server.port 8502
 ```
+
 Then open **http://localhost:8502** in your browser.
 
-### Option B — View Interactive HTML Dashboard (no code needed)
+### Option B — View Interactive HTML Dashboard *(no code needed)*
+
 ```bash
 # Just double-click this file in Windows Explorer:
 outputs\interactive_dashboard.html
 ```
 
-### Option C — Python Pipeline (regenerate all charts + reports)
+### Option C — Python Pipeline *(regenerate all charts + reports)*
+
 ```bash
 python src/build_visualizations.py
 ```
 
 ### Option D — Jupyter Notebook
+
 ```bash
 jupyter notebook notebooks/01_Superstore_Visualization_Story.ipynb
 ```
 
 ### Setup from scratch
+
 ```bash
 python -m venv .venv
-.venv\Scripts\activate          # Windows
+.venv\Scripts\activate        # Windows
 pip install -r requirements.txt
 streamlit run app.py
 ```
@@ -202,13 +209,13 @@ git push -u origin main
 
 ## 👨‍💻 Author
 
-**Ravinder** | CodeAlpha Data Analytics Internship  
+**Ravinder** | CodeAlpha Data Analytics Internship
 📧 Connect on [LinkedIn](https://linkedin.com) | 🐙 [GitHub](https://github.com)
 
 ---
 
 <div align="center">
-<sub>Built as part of the <strong>CodeAlpha Data Analytics Internship</strong> · Task 3: Data Visualization</sub>
+
+*Built as part of the CodeAlpha Data Analytics Internship · Task 3: Data Visualization*
+
 </div>
-#   D a t a _ V i s u a l i z a t i o n _ p r o j e c t  
- 
