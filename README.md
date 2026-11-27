@@ -209,8 +209,10 @@ git push -u origin main
 
 ## 👨‍💻 Author
 
-**Ravinder** | CodeAlpha Data Analytics Internship
-📧 Connect on [LinkedIn](https://linkedin.com) | 🐙 [GitHub](https://github.com)
+**Kummari Siddartha** | CodeAlpha Data Analytics Internship
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kummari%20Siddartha-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kummari-siddartha-759020397/)
+[![GitHub](https://img.shields.io/badge/GitHub-siddukummarisiddu12345--ux-181717?logo=github&logoColor=white)](https://github.com/siddukummarisiddu12345-ux)
 
 ---
 
@@ -219,3 +221,5 @@ git push -u origin main
 *Built as part of the CodeAlpha Data Analytics Internship · Task 3: Data Visualization*
 
 </div>
+#   D a t a _ V i s u a l i z a t i o n _ p r o j e c t  
+ 
